@@ -1,0 +1,21 @@
+== unit tests ==
+test_engine: ALL PASS
+== build attract ==
+build EXIT:0
+== frame oracle (4500 frames, lavapipe headless) ==
+attract frames 4500 ticks 1555 dyn_verts 9282
+engine clock 4500 events 86 dropped 0 log_lines 31166
+engine audio pushed 86 consumed 86 dropped 0 voices 86 stolen 0 particles 260 keyframes 17
+engine state 8 transitions 8 entities 11 score 128400 kills 4 shots 146 hits 5 combo_max 4 level_seg 7 waves 3 checkpoints 3 result_score 128400
+summary {'frames': 4500, 'unique': 4497, 'adjacent_dup': 0, 'empty': 0, 'boundary_diff': True}
+ORACLE PASS keyframes 30/30 identical to baseline
+== log check ==
+log ticks=4500 events=86 entities=26580 states=['1', '2', '3', '4', '5', '6', '7', '8'] slopes={'level': 0.53333375, 'space': 0.5333337499999999, 'boss': 0.5333328571428573}
+LOG PASS
+== log determinism (second render, log only) ==
+attract frames 4500 ticks 1555 dyn_verts 9282
+engine clock 4500 events 86 dropped 0 log_lines 31166
+engine audio pushed 86 consumed 86 dropped 0 voices 86 stolen 0 particles 260 keyframes 17
+engine state 8 transitions 8 entities 11 score 128400 kills 4 shots 146 hits 5 combo_max 4 level_seg 7 waves 3 checkpoints 3 result_score 128400
+LOG DIFF PASS 31166 lines identical
+ALL REGRESSION PASS

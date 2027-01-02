@@ -1,0 +1,24 @@
+PASS event queue fills to capacity
+PASS low priority dropped when full
+PASS high priority evicts when full
+PASS event drop accounting exact
+PASS audio low priority dropped full
+PASS audio high priority evicts full
+PASS entity pool caps at capacity
+PASS entity destroy live
+PASS slot reused with new generation id
+PASS stale id never resolves
+PASS stale destroy ignored
+PASS immortal particle pool caps
+PASS catch-up capped, drops counted
+PASS clock resumes normally after stall
+PASS wave deferred at capacity, not dropped
+PASS deferred wave fires when free
+PASS unregistered state rejected at commit, counted
+PASS same-tick state requests resolve deterministically
+cycles 100 ticks 450000 hash 9f0b58d8b955ac14 dispatched/cycle 76 score 5100 entities_peak 12 event_peak 1 audio_peak 0
+cycle_ms best 2.913 worst 48.123 mean 5.738 total_ms 573.8 ticks_per_sec 784281
+PASS 100 cycles identical hash, no backlog leak
+PASS cycle did real work
+PASS reset-with-backlog replay matches
+P3 STRESS PASS
